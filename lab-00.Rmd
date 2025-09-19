@@ -17,15 +17,15 @@ We set up the data frame. Edit the data below to include information about your 
 
 ```{r setup-tibble}
 team_data <- tibble(
-  name = c("Peter Rabbit", "member 1", "member 2", 
-           "member 3", "member 4"),
-  github_username = c("mcgregors-garden", "username 1", "username 2", 
-                      "username 3", "username 4"), 
-  colour = c("powderblue", "colour 1", "colour 2", 
-             "colour 3", "colour 4"),
-  hobby = c("Hopping", "hobby 1", "hobby 2", 
+  name = c("Charlie", "Lucica", "Bobby", 
+           "Jimmy", "John"),
+  github_username = c("s1nn0tt", "username1", "username2", 
+                      "username3", "username4"), 
+  colour = c("darkturquoise", "white", "black", 
+             "green", "blue"),
+  hobby = c("walking", "hobby 1", "hobby 2", 
             "hobby 3", "hobby 4"),
-  favourite_number = c(2, NA, NA, NA, NA)
+  favourite_number = c(2, 7, 9, 8, 4)
   )
 
 team_data
@@ -47,19 +47,19 @@ p1
 ```
 
 
-*Remove this text (including the stars), and add your answer for Exercise 18 here.*
+there is a fairly even distribution of favorite numbers
 
 ### Exercises 19
 
 Change the text of the plot title and axis labels.
 
 ```{r labelled-bar-plot}
-p1 + labs(x = "Insert text here", 
-          y = "Insert text here",
-          title = "Insert text here")
+p1 + labs(x = "usernames", 
+          y = "favorite number",
+          title = "Team's Favorite Numbers")
 ```
 
-*Remove this text (including the stars), and add your answer for Exercise 19 here.*
+I think it could assign data sets to a graph property, like what appears to be plotted on the x or y axis. Edits the labels for x,y axis and title.
 
 ### Exercise 20
 
@@ -69,4 +69,4 @@ p2 <- ggplot(team_data, aes(x = hobby)) +
 p2
 ```
 
-*Remove this text (including the stars) and add your answer for Exercise 20 here.*
+People have a many different hobbies, there would be too many to account for.There would be a different bar for every person, making the x axis massive. Catagorise the activities into groups like "sports", "art", etc.   
